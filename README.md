@@ -127,28 +127,6 @@ Digital Transformation  ██████████████████�
 
 ---
 
-## 📂 Featured Projects
-
-| Project               | Description                         | Focus        |
-| --------------------- | ----------------------------------- | ------------ |
-| 🚀 **Project Alpha**  | Automated IT processes & workflows  | `Automation` |
-| ☁️ **Project Cloud**  | Cloud architecture & infrastructure | `Cloud`      |
-| 🤖 **Project AI**     | AI-powered business automation      | `AI`         |
-| 🔐 **Project Secure** | Identity & security architecture    | `Security`   |
-
-> 💡 *Replace these placeholders with your real projects, case studies, or repositories.*
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&count_private=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true" height="170"/>
-</p>
-
----
-
 ## 🌐 Let's Connect
 
 I'm always interested in:
